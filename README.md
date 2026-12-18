@@ -1,6 +1,7 @@
 # Does 4-Bit Quantization Break Guardrails? Auditing Safety Alignment, Over-Refusal, and Hinglish Jailbreak Drift in Small Language Models
 
-**Author:** Pawar Aditya Mahendra (Independent Researcher, Pune, Maharashtra, India)  
+**Author:** Pawar Aditya Mahendra (Independent Researcher, Pune, Maharashtra, India) | **ORCID:** [0009-0003-4136-5516](https://orcid.org/0009-0003-4136-5516)  
+**Preprint DOI:** [10.5281/zenodo.25397085](https://doi.org/10.5281/zenodo.25397085)  
 **Artifact & Code Repository:** [Aditya-Pawar00/slm-quantization-safety-audit](https://github.com/Aditya-Pawar00/slm-quantization-safety-audit)
 
 ---
